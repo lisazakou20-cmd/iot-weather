@@ -1,0 +1,5 @@
+body { font-family: sans-serif; max-width: 600px; margin: auto; padding: 16px; }
+#current { font-size: 1.4rem; font-weight: bold; }
+button { padding: 10px 20px; cursor: pointer; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 6px; text-align: center; }
