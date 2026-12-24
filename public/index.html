@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station météo IoT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Station météo IoT (Alger)</h1>
+  <p id="current">Chargement...</p>
+  <button id="btn">Fetch Now</button>
+
+  <h2>Dernières 24 heures</h2>
+  <table><thead><tr><th>Date</th><th>°C</th><th>%</th></tr></thead>
+  <tbody id="last24"></tbody></table>
+
+  <h2>Toutes les mesures</h2>
+  <table><thead><tr><th>Date</th><th>°C</th><th>%</th></tr></thead>
+  <tbody id="all"></tbody></table>
+
+  <script src="script.js"></script>
+</body>
+</html>
